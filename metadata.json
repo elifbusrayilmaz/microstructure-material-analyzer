@@ -1,0 +1,6 @@
+{
+  "name": "Microstructure Material Analyzer",
+  "description": "Farklı endüstriyel alaşımların ve kompozit malzemelerin mikroyapı ile porozite analizini gerçekleştiren, yapay zeka destekli metalurjik görüntü işleme ve kalite kontrol uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
